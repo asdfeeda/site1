@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://methstreamslive.online/sitemap.xml
